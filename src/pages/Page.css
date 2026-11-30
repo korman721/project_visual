@@ -1,0 +1,38 @@
+.page-container {
+  background: #fff;
+  border-radius: 24px;
+  padding: 50px 60px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  min-height: 400px;
+}
+
+.page-title {
+  font-size: 36px;
+  color: #1a1a2e;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.page-text {
+  font-size: 18px;
+  color: #666;
+  line-height: 1.7;
+  max-width: 800px;
+  margin-bottom: 30px;
+}
+
+.page-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 600px;
+}
+
+.page-list li {
+  background: #e8eaf6;
+  padding: 15px 20px;
+  border-radius: 12px;
+  color: #3b3b98;
+  font-weight: 600;
+}
